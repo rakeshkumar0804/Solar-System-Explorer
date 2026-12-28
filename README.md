@@ -9,8 +9,8 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-6.0-3178c6?style=flat-square&logo=typescript&logoColor=white)](https://typescriptlang.org)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4.3-06b6d4?style=flat-square&logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
 [![Vite](https://img.shields.io/badge/Vite-8.2-646cff?style=flat-square&logo=vite&logoColor=white)](https://vite.dev)
-[![Tests](https://img.shields.io/badge/Tests-50%20passing-brightgreen?style=flat-square)]()
-[![License](https://img.shields.io/badge/License-Educational-blue?style=flat-square)]()
+![Tests](https://img.shields.io/badge/Tests-50%20passing-brightgreen?style=flat-square)
+![License](https://img.shields.io/badge/License-Educational-blue?style=flat-square)
 
 <br/>
 
