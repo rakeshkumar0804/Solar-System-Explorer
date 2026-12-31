@@ -9,7 +9,7 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-6.0-3178c6?style=flat-square&logo=typescript&logoColor=white)](https://typescriptlang.org)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4.3-06b6d4?style=flat-square&logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
 [![Vite](https://img.shields.io/badge/Vite-8.2-646cff?style=flat-square&logo=vite&logoColor=white)](https://vite.dev)
-![Tests](https://img.shields.io/badge/Tests-50%20passing-brightgreen?style=flat-square)
+![Tests](https://img.shields.io/badge/Tests-56%20passing-brightgreen?style=flat-square)
 ![License](https://img.shields.io/badge/License-Educational-blue?style=flat-square)
 
 <br/>
@@ -196,7 +196,8 @@ Solar-System-Explorer/
 │   │   └── __tests__/               # ── Test Suites ──────────────────────
 │   │       ├── app.test.tsx           # 12 explorer interaction tests
 │   │       ├── deep.test.tsx          # 19 deep space boundary tests
-│   │       └── math.test.ts          # 8 numerical precision tests
+│   │       ├── math.test.ts          # 8 numerical precision tests
+│   │       └── deep-catalog.test.ts  # 6 destination search/camera/DPR tests
 │   │
 │   ├── components/                  # Legacy 3D components (retained for reference)
 │   ├── data/                        # Planet data · themes · spacecraft catalog
@@ -233,7 +234,8 @@ npm run build
 | `math.test.ts` | 8 | Scale factors · coordinate transforms · ratio bounds |
 | `app.test.tsx` | 12 | Direct mount · world selection · comparison presets · speed controls · dialog focus |
 | `deep.test.tsx` | 19 | All 11 scene transitions · atlas search · geometry bounds · ray budget caps |
-| **Total** | **50** | **All passing** ✅ |
+| `deep-catalog.test.ts` | 6 | Destination search/collections · camera presets · DPR budgets |
+| **Total** | **56** | **All passing** ✅ |
 
 ---
 
